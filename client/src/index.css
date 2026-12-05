@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Source Sans 3", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-navy: #0b1f3a;
+  --color-navy-soft: #163156;
+  --color-navy-dark: #071324;
+  --color-ink: #1c2430;
+  --color-muted: #5c6b7a;
+  --color-teal: #0f766e;
+  --color-teal-bright: #14b8a6;
+  --color-teal-light: #ccfbf1;
+  --color-cream: #f6f1e8;
+  --color-paper: #faf8f5;
+  --color-gold: #c4a574;
+  --color-line: #e5ded3;
+  --color-risk-high: #dc2626;
+  --color-risk-medium: #d97706;
+  --color-risk-low: #059669;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: var(--color-paper);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+/* Cybernetic Grid & Glow Effects */
+.bg-grid-pattern {
+  background-image: radial-gradient(rgba(11, 31, 58, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.bg-grid-pattern-dark {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.glow-teal {
+  box-shadow: 0 0 35px -5px rgba(20, 184, 166, 0.35);
+}
+
+.glow-purple {
+  box-shadow: 0 0 40px -5px rgba(139, 92, 246, 0.35);
+}
+
+.glow-crimson {
+  box-shadow: 0 0 35px -5px rgba(239, 68, 68, 0.35);
+}
+
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
