@@ -22,4 +22,4 @@ The sample report works without an API key. Live investigations need `GEMINI_API
 - Backend: Node.js, Express
 - AI: Gemini (claim extraction and evidence comparison)
 - Retrieval: submitted URL fetch + public web search snippets
-- Storage: local JSON (swapable for PostgreSQL later)
+- Storage: local JSON (swapable for PostgreSQL later)  
